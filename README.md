@@ -19,7 +19,7 @@ Smart Construction Calculator for Android.
 
 - Version: 1.0
 - Platform: Android
-- Price: 1
+- Price: Free
 - Category: Civil Engineering
 
 ## Download
