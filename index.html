@@ -34,6 +34,42 @@
     <link rel="stylesheet" href="style.css">
 </head>
 
+<!-- Civil Engineer Pro APK Download Tracking -->
+
+<script>
+    document.addEventListener("click", function(event) {
+
+        const link = event.target.closest("a[href]");
+
+        if (!link) return;
+
+        const url = new URL(link.href);
+
+        if (url.pathname.toLowerCase().endsWith(".apk")) {
+
+            if (typeof gtag === "function") {
+
+                gtag("event", "apk_download", {
+
+                    app_name: "Civil Engineer Pro",
+
+                    app_version: "1.0.0",
+
+                    file_name: url.pathname.split("/").pop(),
+
+                    download_url: link.href
+
+                });
+
+            }
+
+        }
+
+    });
+</script>
+
+<!-- End APK Download Tracking -->
+
 <body>
 
     <!-- NAVIGATION -->
